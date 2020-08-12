@@ -9,4 +9,5 @@ Podman and Buildah for Docker users - [developers.redhat.com](https://developers
 ### Fedora CoreOS
 
 Fedora CoreOS - First Steps - [matthiaspreu.com](https://www.matthiaspreu.com/posts/fedora-coreos-first-steps/)
+
 Introduction Fedora CoreOS - [openshift.com](https://www.openshift.com/blog/introduction-fedora-coreos-fcos-with-benjamin-gilbert-and-ben-breard-red-hat-openshift-commons-briefing)
